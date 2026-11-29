@@ -45,7 +45,7 @@ export default function BroadbandCancellationsPage() {
           <h2 className={styles.sectionTitle}>Why did one click lead to four emails?</h2>
           <div className="space-y-3">
             <p>The Cancel button alerted service delivery. To get the fee, the manager emailed the account manager, who checked Splynx and sent the amount back. Service delivery then emailed Kelley and waited for her reply before issuing the final bill and cancelling her service.</p>
-            <p>The provider already calculated fees by multiplying the monthly rate by the months left. The gap was in the design of the cancellation. The portal couldn’t read the contract, so people had to carry the answer between systems. If anyone missed Kelley’s reply, her broadband could stay active.</p>
+            <p>The account manager calculated each early termination fee by hand, multiplying the customer’s monthly rate by the number of months left on the contract. The gap was in the design of the cancellation. The portal couldn’t read the contract, so people had to carry the answer between systems. If anyone missed Kelley’s reply, her broadband could stay active.</p>
           </div>
         </Container>
       </section>
