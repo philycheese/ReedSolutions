@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:01,890
+Kelley wants to cancel her broadband.
+
+2
+00:00:02,380 --> 00:00:04,930
+Before she decides, she wants
+to know what it’ll cost.
+
+3
+00:00:05,520 --> 00:00:07,650
+She signs in to her
+provider’s customer portal.
+
+4
+00:00:07,880 --> 00:00:10,950
+That’s where she manages her
+broadband and asks to cancel.
+
+5
+00:00:11,620 --> 00:00:14,530
+Her contract lives in a separate
+billing system called Splynx.
+
+6
+00:00:14,750 --> 00:00:17,100
+The provider already has
+a rule for leaving early.
+
+7
+00:00:17,390 --> 00:00:19,580
+Multiply the monthly rate by the months left.
+
+8
+00:00:20,330 --> 00:00:23,560
+Originally, the Cancel button
+could only alert the service team.
+
+9
+00:00:23,890 --> 00:00:25,240
+It couldn’t look up her contract.
+
+10
+00:00:26,030 --> 00:00:27,940
+Service delivery emailed the account manager.
+
+11
+00:00:28,150 --> 00:00:31,480
+They checked Splynx, worked out
+the fee and emailed it back.
+
+12
+00:00:31,750 --> 00:00:34,250
+Service delivery asked Kelley to accept it.
+
+13
+00:00:34,250 --> 00:00:37,570
+Only when she replied could they
+issue the final bill and cancel.
+
+14
+00:00:37,570 --> 00:00:40,150
+It’s a familiar design problem.
+
+15
+00:00:40,150 --> 00:00:43,590
+One system takes the request.
+Another holds the answer.
+
+16
+00:00:43,590 --> 00:00:47,660
+When the two can’t talk, people
+have to pass messages by hand.
+
+17
+00:00:47,870 --> 00:00:51,480
+Miss one reply and Kelley’s
+broadband stays active.
+
+18
+00:00:52,510 --> 00:00:56,320
+Reed Solutions connected the existing
+Cancel button directly to Splynx.
+
+19
+00:00:56,810 --> 00:00:58,400
+Now, when Kelley clicks Cancel,
+
+20
+00:00:58,750 --> 00:01:01,080
+the portal checks her contract
+while she’s still there.
+
+21
+00:01:01,320 --> 00:01:05,270
+She wants to leave on the first
+of January. Her contract ends in March.
+
+22
+00:01:05,620 --> 00:01:08,470
+Three months at £40 a month comes to £120.
+
+23
+00:01:09,120 --> 00:01:12,530
+She can keep her broadband
+or accept the fee and cancel.
+
+24
+00:01:13,120 --> 00:01:13,650
+She accepts.
+
+25
+00:01:14,320 --> 00:01:16,670
+Her answer and the amount go
+straight onto the request,
+
+26
+00:01:16,930 --> 00:01:18,040
+ready for final billing.
+
+27
+00:01:18,890 --> 00:01:20,640
+Alex’s contract has already ended.
+
+28
+00:01:20,970 --> 00:01:22,700
+He can cancel without accepting a fee.
+
+29
+00:01:23,850 --> 00:01:25,800
+Cancellations are one small example.
+
+30
+00:01:26,310 --> 00:01:29,440
+At Reed Solutions, we walk through
+everyday jobs with your team.
+
+31
+00:01:30,010 --> 00:01:32,580
+Where does someone retype
+a figure or chase a reply?
+
+32
+00:01:32,920 --> 00:01:35,100
+Connecting the software you already use
+
+33
+00:01:35,100 --> 00:01:37,890
+can save time and prevent
+mistakes across your business.
+

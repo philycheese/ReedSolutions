@@ -58,4 +58,33 @@ export const frameCostingExample = {
   customerPdf: `${frameMedia}/FC-218-B.pdf`,
 };
 
-export const integrationExamples = [workshopExample, frameCostingExample];
+const broadbandMedia = "/media/integrations/broadband-cancellations";
+
+export const broadbandExample = {
+  title: "Broadband cancellations & contract fees",
+  href: "/integrations/broadband-cancellations/",
+  industry: "Internet service providers",
+  software: ["Customer portal", "Splynx", "Microsoft Outlook"],
+  blurb: "Kelley’s portal takes her cancellation request, while her provider’s billing system holds her contract. Connecting the two replaces four emails with a £120 fee she can review on screen.",
+  film: {
+    title: "What will it cost to cancel?",
+    label: "Broadband cancellation film",
+    duration: "1 min 38 sec",
+    burnedInCaptions: true,
+    src: `${broadbandMedia}/broadband-film.mp4?v=3`,
+    poster: `${broadbandMedia}/poster.png?v=2`,
+    portrait: {
+      src: `${broadbandMedia}/broadband-film-portrait.mp4?v=3`,
+      poster: `${broadbandMedia}/poster-portrait.png?v=2`,
+    },
+    captions: `${broadbandMedia}/broadband-captions.vtt?v=3`,
+  },
+  screenshot: {
+    src: `${broadbandMedia}/fee-review.png?v=2`,
+    width: 929,
+    height: 741,
+    alt: "Kelley’s portal shows a £120 early termination fee for three months at £40. She can keep her broadband or accept the fee and cancel.",
+  },
+};
+
+export const integrationExamples = [workshopExample, frameCostingExample, broadbandExample];
