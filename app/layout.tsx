@@ -89,6 +89,17 @@ const colourThemes = [
     particles: ["#173940", "#4B6670", "#7B493D", "#E9DFAF", "#385C50"],
     blend: "multiply",
   },
+  {
+    bg: "#FCF5E9",
+    text: "#233C5F",
+    muted: "#4E617B",
+    soft: "rgba(35, 60, 95, 0.90)",
+    faint: "rgba(35, 60, 95, 0.72)",
+    line: "#C8C9C8",
+    shadow: "rgba(35, 60, 95, 0.20)",
+    particles: ["#233C5F", "#4E617B", "#798698", "#C8C9C8", "#EFEAE1"],
+    blend: "multiply",
+  },
 ];
 
 const colourThemeScript = `(() => {
