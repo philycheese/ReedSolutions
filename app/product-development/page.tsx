@@ -111,11 +111,11 @@ export default function ProductDevelopmentPage() {
                   </span>
                 </Link>
                 <Link
-                  href="/ai-and-automation"
+                  href="/how-we-automate-your-business/"
                   className="border-t border-line border-b border-b-ink py-5 text-2xl font-medium tracking-tightish text-ink transition-colors hover:bg-ink hover:text-canvas md:text-3xl"
                 >
                   <span className="flex items-center justify-between px-1">
-                    <span>AI & Automation</span>
+                    <span>How we automate your business</span>
                     <span aria-hidden="true">→</span>
                   </span>
                 </Link>

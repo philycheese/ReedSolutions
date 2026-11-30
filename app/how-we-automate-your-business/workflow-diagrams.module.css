@@ -1,0 +1,75 @@
+.light, .dark {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: clamp(1.2rem, 2.8vw, 2rem);
+  min-width: 0;
+  padding: clamp(1.15rem, 2.4vw, 2.2rem);
+}
+.light { color: #233a30; background: #f5f2e9; border: 1px solid #c9cfc2; }
+.dark { color: #f3f3e9; background: #233c34; border: 1px solid #233c34; }
+.caption {
+  font-size: clamp(1.45rem, 2.35vw, 2.3rem);
+  font-weight: 500;
+  letter-spacing: -.055em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: center;
+}
+.lane {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  text-align: center;
+  padding: .4rem .3rem;
+}
+.lane + .lane { border-left: 1px solid #c7cebf; }
+.label { color: #536456; font-size: clamp(.81rem, 1vw, 1rem); }
+.action { font-weight: 500; font-size: clamp(.91rem, 1.4vw, 1.25rem); letter-spacing: -.035em; line-height: 1.2; }
+.sequence { width: min(90%, 12rem); height: auto; }
+.sequence path, .sequence circle, .scope path, .scope circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sequence .manualLine { stroke: #9a9e91; stroke-dasharray: 2 4; }
+.manualStep rect { fill: #faf8ef; stroke: #a9b3a4; }
+.sequence .linkBase { stroke: #aabda5; stroke-width: 2.2; }
+.sequence .linkFlow { stroke: #46704d; stroke-width: 2.6; }
+.linkedTools rect { fill: #deead7; stroke: #789373; }
+.scope { align-self: center; width: 100%; height: auto; }
+.scope text { font: 500 21px "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.035em; fill: currentColor; }
+.scope .branchBase { stroke: #698575; stroke-width: 2.4; }
+.scope .agentBranch { stroke: #bed994; stroke-width: 2.4; }
+.scope .teamBranch { stroke: #e5be80; stroke-width: 2.4; }
+.agent rect { fill: #c9dda6; }
+.agent { color: #263d31; }
+.routine rect { fill: #324f42; stroke: #829d7d; }
+.routine path { color: #c9e69d; }
+.review { color: #3e3729; }
+.review rect { fill: #ead4ac; }
+@media (prefers-reduced-motion: no-preference) {
+  .light[data-animate] .manualStep rect { animation: copyStep 10s ease-in-out var(--step-delay, 0s) infinite; }
+  .manualStep:nth-of-type(2) { --step-delay: 1.2s; }
+  .manualStep:nth-of-type(3) { --step-delay: 2.4s; }
+  .light[data-animate] .linkFlow { animation: drawLine 10s ease-in-out 4s infinite backwards; }
+  .dark[data-animate] .agentBranch { animation: drawLine 10s ease-in-out infinite; }
+  .dark[data-animate] .teamBranch { animation: drawLine 10s ease-in-out 2s infinite backwards; }
+}
+@keyframes copyStep {
+  0%, 23%, 100% { fill: #faf8ef; }
+  6%, 15% { fill: #e8d7ab; }
+}
+@keyframes drawLine {
+  0% { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
+  3% { opacity: 1; }
+  24%, 84% { stroke-dasharray: 1; stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dasharray: 1; stroke-dashoffset: 0; opacity: 0; }
+}

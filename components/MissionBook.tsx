@@ -7,8 +7,8 @@ import { contactEmail } from "@/lib/content";
 
 const serviceLinks = [
   {
-    title: "AI & Automation",
-    href: "/ai-and-automation",
+    title: "How we automate your business",
+    href: "/how-we-automate-your-business/",
   },
   {
     title: "Integrations",
