@@ -8,10 +8,10 @@ import styles from "./approach.module.css";
 
 const media = "/media/how-we-automate-your-business/how-we-work";
 const film = {
-  wide: `${media}.mp4?v=5`,
-  poster: `${media}-poster.png?v=4`,
-  portrait: { src: `${media}-portrait.mp4?v=5`, poster: `${media}-poster-portrait.png?v=4` },
-  captions: `${media}.vtt?v=4`,
+  wide: `${media}.mp4?v=11`,
+  poster: `${media}-poster.png?v=9`,
+  portrait: { src: `${media}-portrait.mp4?v=11`, poster: `${media}-poster-portrait.png?v=9` },
+  captions: `${media}.vtt?v=6`,
 };
 const sectionName = "How we automate your business";
 const filmTitle = "How we work for you";
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: "/how-we-automate-your-business/",
-    images: [{ url: film.poster, width: 1920, height: 1080, alt: "How we work for you. From meeting your team to connecting your tools." }],
+    images: [{ url: film.poster, width: 1920, height: 1080, alt: "How we work for you, by Reed Solutions." }],
   },
 };
 
@@ -49,7 +49,7 @@ export default function BusinessAutomationPage() {
           <IntegrationFilm
             title={filmTitle}
             label={filmTitle}
-            duration="1 min 47 sec"
+            duration="1 min 34 sec"
             src={film.wide}
             poster={film.poster}
             portrait={film.portrait}
