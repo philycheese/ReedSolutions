@@ -27,6 +27,34 @@ export const workshopExample = {
   },
 };
 
+const propertyMedia = "/media/integrations/repair-approvals";
+
+export const propertyExample = {
+  title: "Property management platform",
+  href: "/integrations/repair-approvals/",
+  industry: "Property management",
+  software: ["GARAIO REM", "Microsoft Outlook", "SharePoint"],
+  blurb: "Quaihaus arranges repairs for building owners in Zürich. When a plumber quotes the same price at two addresses, Nora can give him the go-ahead at one and needs the owner’s permission at the other.",
+  film: {
+    title: "Can we tell the plumber to go ahead?",
+    label: "Quaihaus film",
+    duration: "1 min 57 sec",
+    src: `${propertyMedia}/quaihaus-film.mp4?edit=2`,
+    poster: `${propertyMedia}/poster.png`,
+    portrait: {
+      src: `${propertyMedia}/quaihaus-film-portrait.mp4?edit=2`,
+      poster: `${propertyMedia}/poster-portrait.png`,
+    },
+    captions: `${propertyMedia}/quaihaus-captions.vtt?edit=2`,
+  },
+  screenshot: {
+    src: `${propertyMedia}/repair-register.png`,
+    width: 1000,
+    height: 818,
+    alt: "Quaihaus repair register in Zürich. Lindenweg needs owner approval. The same CHF 1,850 quote at Seestrasse is within the owner’s limit.",
+  },
+};
+
 const frameMedia = "/media/integrations/frame-costing";
 
 export const frameCostingExample = {
@@ -87,4 +115,4 @@ export const broadbandExample = {
   },
 };
 
-export const integrationExamples = [workshopExample, frameCostingExample, broadbandExample];
+export const integrationExamples = [workshopExample, propertyExample, frameCostingExample, broadbandExample];

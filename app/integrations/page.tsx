@@ -19,14 +19,14 @@ export default function IntegrationsPage() {
           <p className={styles.label}>Integrations</p>
           <div className={styles.intro}>
             <h1 className={styles.title}>Connect systems.<br />Simplify work.</h1>
-            <p>See how we connect the software your team already uses, one everyday job at a time.</p>
+            <p>See examples of how we can connect the software your team already uses, and build custom platforms that sit on top.</p>
           </div>
         </Container>
       </header>
 
       <section className={styles.feature} aria-label="Integration examples">
         <Container>
-          {integrationExamples.map((example) => (
+          {integrationExamples.map((example, index) => (
             <article className={styles.example} key={example.href}>
               <div className={styles.exampleShot}>
                 <Image
@@ -38,7 +38,7 @@ export default function IntegrationsPage() {
                 />
               </div>
               <div className={styles.exampleCopy}>
-                <p className={styles.label}>{example.industry}</p>
+                <p className={styles.label}>Example {index + 1} - {example.industry}</p>
                 <h2 className={styles.featureTitle}>
                   <Link className={styles.exampleLink} href={example.href}>{example.title}</Link>
                 </h2>
