@@ -97,7 +97,7 @@ const colourThemes = [
     faint: "rgba(35, 60, 95, 0.72)",
     line: "#C8C9C8",
     shadow: "rgba(35, 60, 95, 0.20)",
-    particles: ["#233C5F", "#4E617B", "#798698", "#C8C9C8", "#EFEAE1"],
+    particles: ["#718197", "#536881", "#395272", "#162D4B", "#233C5F"],
     blend: "multiply",
   },
 ];
